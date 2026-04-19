@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Resultados generados
+resultados.csv
+baseline.json
+benchmark_conv1d.png
+
+# Entornos virtuales
+.venv/
+env/
+
+# Editores
+.vscode/
+*.swp
