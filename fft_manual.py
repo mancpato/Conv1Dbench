@@ -10,29 +10,18 @@ Restricción: la longitud de la señal debe ser potencia de 2.
 
 import numpy as np
 
-
-# ---------------------------------------------------------------------------
 # Validación interna
-# ---------------------------------------------------------------------------
-
 def _es_potencia_de_2(n: int) -> bool:
     return n > 0 and (n & (n - 1)) == 0
-
-
-# ---------------------------------------------------------------------------
-# Transformadas
-# ---------------------------------------------------------------------------
 
 def fft(x: np.ndarray) -> np.ndarray:
     """
     FFT recursiva de Cooley-Tukey (decimación en tiempo, radix-2).
 
     Parámetros
-    ----------
     x : np.ndarray — señal de entrada, longitud potencia de 2.
 
     Retorna
-    -------
     np.ndarray complex128 — espectro de longitud len(x).
     """
     x = np.asarray(x, dtype=np.complex128)
@@ -65,11 +54,9 @@ def ifft(X: np.ndarray) -> np.ndarray:
     Reutiliza fft() sin duplicar lógica.
 
     Parámetros
-    ----------
     X : np.ndarray — espectro, longitud potencia de 2.
 
     Retorna
-    -------
     np.ndarray complex128 — señal reconstruida de longitud len(X).
     """
     X = np.asarray(X, dtype=np.complex128)
@@ -77,10 +64,7 @@ def ifft(X: np.ndarray) -> np.ndarray:
     return np.conj(fft(np.conj(X))) / N
 
 
-# ---------------------------------------------------------------------------
 # Verificación rápida (python fft_manual.py)
-# ---------------------------------------------------------------------------
-
 if __name__ == "__main__":
     from signals import generate
 
@@ -113,4 +97,3 @@ if __name__ == "__main__":
     error_f4 = np.max(np.abs(ifft(fft(x)) - x))
     print(f"\nU-F4  ifft(fft(noise64)) ≈ x — error: {error_f4:.2e}")
     print(f"      {'PASS' if error_f4 < 1e-10 else 'FAIL'}")
-

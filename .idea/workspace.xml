@@ -4,16 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1e236cb-01fe-411e-b4d4-51d932db57ce" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/Conv1Dbench.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/EspeciC.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PlanC.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fft_manual.py" afterDir="false" />
+    <list default="true" id="f1e236cb-01fe-411e-b4d4-51d932db57ce" name="Changes" comment="Add initial project structure and files for 1D convolution benchmarking&#10;&#10;- Create .gitignore to exclude Python cache and environment files&#10;- Add Conv1Dbench.iml for project configuration&#10;- Introduce EspeciC.md and PlanC.md for project specifications and development plan&#10;- Implement fft_manual.py for manual FFT and IFFT functions&#10;- Add test files and modules for convolution algorithms&#10;- Set up modules.xml and other IDE configuration files">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fft_manual.py" beforeDir="false" afterPath="$PROJECT_DIR$/fft_manual.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,34 +40,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.CovBenchK.executor&quot;: &quot;Run&quot;,
-    &quot;Python.benchmark.executor&quot;: &quot;Run&quot;,
-    &quot;Python.conv1d_intro.executor&quot;: &quot;Run&quot;,
-    &quot;Python.plotBench.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/ProyPy/Conv1Dbench&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.CovBenchK.executor": "Run",
+    "Python.benchmark.executor": "Run",
+    "Python.conv1d_intro.executor": "Run",
+    "Python.conv_direct.executor": "Run",
+    "Python.fft_manual.executor": "Run",
+    "Python.plotBench.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/ProyPy/Conv1Dbench",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\ProyPy\Conv1Dbench" />
@@ -83,8 +78,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-3bd3a6803838-JavaScript-PY-261.22158.340" />
-        <option value="bundled-python-sdk-b63d5a1f7c97-b61e75351b1f-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.22158.340" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.23567.174" />
+        <option value="bundled-python-sdk-024ed6589d45-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.23567.174" />
       </set>
     </attachedChunks>
   </component>
@@ -99,15 +94,33 @@
       <workItem from="1775917798037" duration="8414000" />
       <workItem from="1776058386511" duration="1285000" />
       <workItem from="1776060740454" duration="799000" />
-      <workItem from="1776475720480" duration="5742000" />
+      <workItem from="1776475720480" duration="6124000" />
+      <workItem from="1776604976935" duration="312000" />
+      <workItem from="1777486622274" duration="245000" />
+      <workItem from="1777486952243" duration="939000" />
     </task>
+    <task id="LOCAL-00001" summary="Add initial project structure and files for 1D convolution benchmarking&#10;&#10;- Create .gitignore to exclude Python cache and environment files&#10;- Add Conv1Dbench.iml for project configuration&#10;- Introduce EspeciC.md and PlanC.md for project specifications and development plan&#10;- Implement fft_manual.py for manual FFT and IFFT functions&#10;- Add test files and modules for convolution algorithms&#10;- Set up modules.xml and other IDE configuration files">
+      <option name="closed" value="true" />
+      <created>1776604404263</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776604404264</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add initial project structure and files for 1D convolution benchmarking&#10;&#10;- Create .gitignore to exclude Python cache and environment files&#10;- Add Conv1Dbench.iml for project configuration&#10;- Introduce EspeciC.md and PlanC.md for project specifications and development plan&#10;- Implement fft_manual.py for manual FFT and IFFT functions&#10;- Add test files and modules for convolution algorithms&#10;- Set up modules.xml and other IDE configuration files" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add initial project structure and files for 1D convolution benchmarking&#10;&#10;- Create .gitignore to exclude Python cache and environment files&#10;- Add Conv1Dbench.iml for project configuration&#10;- Introduce EspeciC.md and PlanC.md for project specifications and development plan&#10;- Implement fft_manual.py for manual FFT and IFFT functions&#10;- Add test files and modules for convolution algorithms&#10;- Set up modules.xml and other IDE configuration files" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Conv1Dbench$CovBenchK.coverage" NAME="CovBenchK Coverage Results" MODIFIED="1776010964071" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/benchmark_py$conv_direct.coverage" NAME="conv_direct Coverage Results" MODIFIED="1777487070734" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/benchmark_py$fft_manual.coverage" NAME="fft_manual Coverage Results" MODIFIED="1777487269662" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Conv1Dbench$conv1d_intro.coverage" NAME="conv1d_intro Coverage Results" MODIFIED="1776061492081" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Conv1Dbench$benchmark.coverage" NAME="benchmark Coverage Results" MODIFIED="1776007536975" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Conv1Dbench$plotBench.coverage" NAME="plotBench Coverage Results" MODIFIED="1776007704172" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

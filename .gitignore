@@ -4,8 +4,9 @@ __pycache__/
 
 # Resultados generados
 resultados.csv
+resultados.json
 baseline.json
-benchmark_conv1d.png
+*.png
 
 # Entornos virtuales
 .venv/
@@ -13,4 +14,5 @@ env/
 
 # Editores
 .vscode/
+.idea/
 *.swp
